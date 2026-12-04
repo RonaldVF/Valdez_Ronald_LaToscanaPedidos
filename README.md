@@ -13,12 +13,15 @@ Aplicación para registrar pedidos de la pizzeria La Toscana, organizar controle
 
 ## Capturas de pantalla
 * **Estado inicial:**
+  
 <img width="824" height="723" alt="image" src="https://github.com/user-attachments/assets/90d39a49-116d-493e-8cc9-409ecdd41e8e" />
 
 * **Calculo realizado:**
+  
   <img width="819" height="720" alt="image" src="https://github.com/user-attachments/assets/075e6c7a-7432-48d4-9d4e-e2ac62915c51" />
 
 * **Mensajes de validacion:**
+  
   <img width="819" height="723" alt="image" src="https://github.com/user-attachments/assets/22102c98-4e24-477a-87b0-7acd04c5d5e6" />
   
   ---
